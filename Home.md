@@ -1,6 +1,3 @@
-Welcome to the aeyama wiki!
+Now it's tome for real wiki.
 
-
-... it's coming I guess, don't except much it's new for us.
-
-Page: [Nice](https://github.com/Aeyama-Mod/aeyama/wiki/New-page-cool)
+Be patient it will be coming
