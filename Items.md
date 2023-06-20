@@ -12,3 +12,12 @@ dog | bird | cat
 foo | foo  | foo
 bar | bar  | bar
 baz | baz  | baz
+
+<details>
+<summary>Click to expand/collapse the list</summary>
+
+- Item 1
+- Item 2
+- Item 3
+
+</details>
