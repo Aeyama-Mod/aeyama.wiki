@@ -9,32 +9,14 @@ This page will list every item in the mod with their name, description and stats
 
 ### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-lumber.png" alt="woodLumber" align="center"/> Lumber</summary>
 **Name:** `woodLumber` <br/>
+**Localized Name:** Lumber <br/>
+**Localized Description:** Transformed wood, mostly used in constructions. <br/>
+
 **Produced in:** [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/drills/wood-harvester.png" alt="woodHarvester" width=32 height=32 align="center"/>](https://github.com/Aeyama-Mod/aeyama/wiki/Blocks#-wood-harvester) <br/>
 **Produced with:** <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/environment/walls/wall-tree1.png" alt="tree" width=32 height=32 align="center"/>
 
-<details><summary>Localized Name</summary>
 
-&nbsp;   `EN` Lumber <br/>
-&nbsp;   `zh_CN` 木材 <br/>
-&nbsp;   `uk_UA` Дошки <br/>
-&nbsp;   `RU` Доски <br/>
-&nbsp;   `PL` Deski <br/>
-&nbsp;   `FR` Bois de Charpente <br/>
-&nbsp;   `ES` Tablas <br/>
-
-</details>
-<details><summary>Localized Description</summary>
-
-&nbsp;   `EN` Transformed wood, mostly used in constructions. <br/>
-&nbsp;   `zh_CN` 变形的木头，主要用于建筑。 <br/>
-&nbsp;   `uk_UA` Пероблена деревина, яка використовується в конструкціях. <br/>
-&nbsp;   `RU` Преобразованная древесина, используемая в конструкциях. <br/>
-&nbsp;   `PL` *No translation*<br/>
-&nbsp;   `FR` Bois transformé utilisé dans la construction. <br/>
-&nbsp;   `ES` Madera transformada, usado en construcciones. <br/>
-
-</details>
-<details><summary>Stats</summary>
+<details><summary><b>Stats</b></summary>
 
 &nbsp;   `explosiveness:` 0% <br/>
 &nbsp;   `flammability:` 90% <br/>
