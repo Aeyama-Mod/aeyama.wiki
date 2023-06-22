@@ -4,7 +4,7 @@ This page will list every item in the mod with their name, description and stats
 
 ## Materials</summary>
 
-<!-- Lumber  -->
+<!---Lumber -->
 <details><summary>
 
 ### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-lumber.png" alt="woodLumber" align="center"/> Lumber</summary>
@@ -27,55 +27,269 @@ This page will list every item in the mod with their name, description and stats
 </details>
 
 </details>
-<!-- Lumber  -->
+<!---Lumber -->
 
-<!-- Shreds  -->
+<!---Shreds -->
 <details><summary>
 
 ### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-shreds.png" alt="woodShreds" align="center"/> Shreds</summary>
 
 </details>
-<!-- Shreds  -->
+<!---Shreds -->
 
-<!-- Lumber Dry  -->
+<!---Lumber Dry -->
 <details><summary>
 
 ### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-lumber-dry.png" alt="woodLumberDry" align="center"/> Lumber Dry</summary>
 
 </details>
-<!-- Lumber Dry  -->
+<!---Lumber Dry -->
 
-<!-- Carbon  -->
+<!---Carbon -->
 <details><summary>
 
 ### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/carbon.png" alt="carbon" align="center"/> Carbon</summary>
 
 </details>
-<!-- Carbon  -->
+<!---Carbon -->
 
-<!-- Stone  -->
+<!---Stone -->
 <details><summary>
 
 ### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/stone.png" alt="stone" align="center"/> Stone</summary>
 
 </details>
-<!-- Stone  -->
+<!---Stone -->
 
-<!-- Stone Pebbles  -->
+<!---Stone Pebbles -->
 <details><summary>
 
 ### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/stone-pebbles.png" alt="stonePebbles" align="center"/> Stone Pebbles</summary>
 
 </details>
-<!-- Stone Pebbles  -->
+<!---Stone Pebbles -->
 
-<!-- Stone Brick  -->
+<!---Stone Brick -->
 <details><summary>
 
 ### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/stone-brick.png" alt="stoneBrick" align="center"/> Stone Brick</summary>
 
 </details>
-<!-- Stone Brick  -->
+<!---Stone Brick -->
+
+<!---Raw Iron -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/raw-iron.png" alt="rawIron" align="center"/> Raw Iron</summary>
+
+</details>
+<!---Raw Iron -->
+
+<!---Iron -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/iron.png" alt="iron" align="center"/> Iron</summary>
+
+</details>
+<!---Iron -->
+
+<!---Steel -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/steel.png" alt="steel" align="center"/> Steel</summary>
+
+</details>
+<!---Steel -->
+
+<!---Raw Copper -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/raw-copper.png" alt="rawCopper" align="center"/> Raw Copper</summary>
+
+</details>
+<!---Raw Copper -->
+
+<!---Copper -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/copper.png" alt="copper" align="center"/> Copper</summary>
+
+</details>
+<!---Copper -->
+
+<!---Brass -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/brass.png" alt="brass" align="center"/> Brass</summary>
+
+</details>
+<!---Brass -->
+
+<!---Raw Zinc -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/raw-zinc.png" alt="rawZinc" align="center"/> Raw Zinc</summary>
+
+</details>
+<!---Raw Zinc -->
+
+<!---Zinc -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/zinc.png" alt="zinc" align="center"/> Zinc</summary>
+
+</details>
+<!---Zinc  -->
+
+<!---Raw Tin -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/raw-tin.png" alt="rawTin" align="center"/> Raw Tin</summary>
+
+</details>
+<!---Raw Tin -->
+
+<!---Tin -->
+<details><summary>
+
+### <!--<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/tin.png" alt="tin" align="center"/>--> Tin</summary>
+
+</details>
+<!---Tin -->
+
+<!---Bronze -->
+<details><summary>
+
+### <!--<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/bronze.png" alt="bronze" align="center"/>--> Bronze</summary>
+
+</details>
+<!---Bronze -->
+
+<!---Raw Aluminium -->
+<details><summary>
+
+### <!--<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/raw-aluminium.png" alt="rawAluminium" align="center"/>--> Raw Aluminium</summary>
+
+</details>
+<!---Raw Aluminium -->
+
+<!---Aluminium -->
+<details><summary>
+
+### <!--<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/aluminium.png" alt="aluminium" align="center"/>--> Aluminium</summary>
+
+</details>
+<!---Aluminium -->
+
+<!---Raw Titanium -->
+<details><summary>
+
+### <!--<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/raw-titanium.png" alt="rawTitanium" align="center"/>--> Raw Titanium</summary>
+
+</details>
+<!---Raw Titanium -->
+
+<!---Titanium -->
+<details><summary>
+
+### <!--<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/titanium.png" alt="titanium" align="center"/>--> Titanium</summary>
+
+</details>
+<!---Titanium -->
+
+<!---Sand -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/sand.png" alt="sand" align="center"/> Sand</summary>
+
+</details>
+<!---Sand -->
+
+<!---Blueprint -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/blueprint.png" alt="blueprint" align="center"/> Blueprint</summary>
+
+</details>
+<!---Blueprint -->
+
+<!---Advanced Blueprint -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/advanced-blueprint.png" alt="advancedBlueprint" align="center"/> Advanced Blueprint</summary>
+
+</details>
+<!---Advanced Blueprint -->
+
+<!---Special Blueprint Defense -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/special-blueprint-defense.png" alt="specialBlueprintDefense" align="center"/> Special Blueprint Defense</summary>
+
+</details>
+<!---Special Blueprint Defense -->
+
+<!---Special Blueprint Offense -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/special-blueprint-offense.png" alt="specialBlueprintOffense" align="center"/> Special Blueprint Offense</summary>
+
+</details>
+<!---Special Blueprint Offense -->
+</details>
+
+<details><summary>
+
+## Ammunition</summary>
+
+<!---Rifle -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/weapon/ammunition-rifle.png" alt="rifle" align="center"/> Rifle</summary>
+
+</details>
+<!---Rifle -->
+
+<!---High Caliber -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/weapon/ammunition-high-caliber.png" alt="highCaliber" align="center"/> High Caliber</summary>
+
+</details>
+<!---High Caliber -->
+
+<!---Combustible Canister -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/weapon/ammunition-combustible-canister.png" alt="combustibleCanister" align="center"/> Combustible Canister</summary>
+
+</details>
+<!---Combustible Canister -->
+
+<!---Rocket -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/weapon/ammunition-rocket.png" alt="rocket" align="center"/> Rocket</summary>
+
+</details>
+<!---Rocket -->
+
+<!---Shotgun Shell -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/weapon/ammunition-shotgun-shell.png" alt="shotgunShell" align="center"/> Shotgun Shell</summary>
+
+</details>
+<!---Shotgun Shell -->
+
+<!---Shotgun Slug -->
+<details><summary>
+
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/weapon/ammunition-shotgun-slug.png" alt="shotgunSlug" align="center"/> Shotgun Slug</summary>
+
+</details>
+<!---Shotgun Slug -->
+</details>
 
 ---
 
@@ -89,7 +303,7 @@ More will come soon, this takes times.
 " " special space
 -->
 
-<!--- Links --->
+<!----Links --->
 [BaseMaterial]: https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/
 
 [WoodLumberIcon]: https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-lumber.png

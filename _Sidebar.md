@@ -1,7 +1,7 @@
 # Home
-[:house: Home](https://github.com/Aeyama-Mod/aeyama/wiki)
+- [:house: Home](https://github.com/Aeyama-Mod/aeyama/wiki)
 
-<!-- Items  -->
+<!---Items  -->
 <details><summary>
 
 ## Items</summary>
@@ -13,9 +13,34 @@
 - [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/stone.png" alt="stone" align="center"/> Stone](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-stone)
 - [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/stone-pebbles.png" alt="stonePebbles" align="center"/> Stone Pebbles](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-stone-pebbles)
 - [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/stone-brick.png" alt="stoneBrick" align="center"/> Stone Brick](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-stone-brick)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/raw-iron.png" alt="rawIron" align="center"/> Raw Iron](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-raw-iron)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/iron.png" alt="iron" align="center"/> Iron](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-iron)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/steel.png" alt="steel" align="center"/> Steel](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-steel)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/raw-copper.png" alt="rawCopper" align="center"/> Raw Copper](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-raw-copper)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/copper.png" alt="copper" align="center"/> Copper](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-copper)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/brass.png" alt="brass" align="center"/> Brass](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-brass)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/raw-zinc.png" alt="rawZinc" align="center"/> Raw Zinc](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-raw-zinc)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/zinc.png" alt="zinc" align="center"/> Zinc](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-zinc)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/raw-tin.png" alt="rawTin" align="center"/> Raw Tin](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-raw-tin)
+- [<!--<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/tin.png" alt="tin" align="center"/>--> Tin](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-tin)
+- [<!--<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/bronze.png" alt="bronze" align="center"/>--> Bronze](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-bronze)
+- [<!--<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/raw-aluminium.png" alt="rawAluminium" align="center"/>--> Raw Aluminium](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-raw-aluminium)
+- [<!--<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/aluminium.png" alt="aluminium" align="center"/>--> Aluminium](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-aluminium)
+- [<!--<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/raw-titanium.png" alt="rawTitanium" align="center"/>--> Raw Titanium](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-raw-titanium)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/sand.png" alt="sand" align="center"/> Sand](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-sand)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/blueprint.png" alt="blueprint" align="center"/> Blueprint](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-blueprint)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/advanced-blueprint.png" alt="advancedBlueprint" align="center"/> Advanced Blueprint](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-advanced-blueprint)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/special-blueprint-defense.png" alt="specialBlueprintDefense" align="center"/> Special Blueprint Defense](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-special-blueprint-defense)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/special-blueprint-offense.png" alt="specialBlueprintOffense" align="center"/> Special Blueprint Offense](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-special-blueprint-offense)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/weapon/ammunition-rifle.png" alt="rifle" align="center"/> Rifle](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-rifle)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/weapon/ammunition-high-caliber.png" alt="highCaliber" align="center"/> High Caliber](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-high-caliber)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/weapon/ammunition-combustible-canister.png" alt="combustibleCanister" align="center"/> Combustible Canister](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-combustible-canister)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/weapon/ammunition-rocket.png" alt="rocket" align="center"/> Rocket](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-rocket)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/weapon/ammunition-shotgun-shell.png" alt="shotgunShell" align="center"/> Shotgun Shell](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-shotgun-shell)
+- [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/weapon/ammunition-shotgun-slug.png" alt="shotgunSlug" align="center"/> Shotgun Slug](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-shotgun-slug)
 
 </details>
-<!-- Items  -->
+<!---Items  -->
 
 <!-- Blocks  -->
 <details><summary>
