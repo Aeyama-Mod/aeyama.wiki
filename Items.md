@@ -7,24 +7,23 @@ This page will list every item in the mod with their name, description and stats
 <!---Lumber -->
 <details><summary>
 
-- ### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-lumber.png" alt="woodLumber" align="center"/> Lumber</summary>
-**Name:** `woodLumber` <br/>
-**Localized Name:** Lumber <br/>
-**Localized Description:** Transformed wood, mostly used in constructions. <br/>
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-lumber.png" alt="woodLumber" align="center"/> Lumber</summary>
 
-**Produced in:** [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/drills/wood-harvester.png" alt="woodHarvester" width=32 height=32 align="center"/>](https://github.com/Aeyama-Mod/aeyama/wiki/Blocks#-wood-harvester) <br/>
-**Produced with:** <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/environment/walls/wall-tree1.png" alt="tree" width=32 height=32 align="center"/>
+- **Name:** `woodLumber`
+- **Localized Name:** Lumber
+- **Localized Description:** Transformed wood, mostly used in constructions.
+<br/><br/>
 
+- **Produced in:** [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/drills/wood-harvester.png" alt="woodHarvester" width=32 height=32 align="center"/>](https://github.com/Aeyama-Mod/aeyama/wiki/Blocks#-wood-harvester)
+- **Produced with:** <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/environment/walls/wall-tree1.png" alt="tree" width=32 height=32 align="center"/>
 
-<details><summary><b>Stats</b></summary>
+- <details><summary><b>Stats</b></summary>
 
 &nbsp;   `explosiveness:` 0% <br/>
 &nbsp;   `flammability:` 90% <br/>
 &nbsp;   `radioactivity:` 0% <br/>
 &nbsp;   `charge:` 0% <br/>
-&nbsp;   `hardness:` 0% <br/>
-
-</details>
+&nbsp;   `hardness:` 0 <br/>
 
 </details>
 <!---Lumber -->

@@ -4,7 +4,7 @@
 <!---Items  -->
 <details><summary>
 
-## Items</summary>
+## [Items](https://github.com/Aeyama-Mod/aeyama/wiki/Items)</summary>
 
 - [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-lumber.png" alt="woodLumber" align="center"/> Lumber](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-lumber)
 - [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-shreds.png" alt="woodShreds" align="center"/> Shreds](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-shreds)
