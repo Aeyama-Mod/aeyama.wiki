@@ -1,6 +1,6 @@
 <details><summary>
 
-## Language: <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/180px-Flag_of_Ukraine.svg.png" width=32 align="center"> [Ukrainian](https://github.com/Aeyama-Mod/aeyama/wiki/Home-ua) </summary>
+## Language: <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/180px-Flag_of_Ukraine.svg.png" width=32 align="center"> Ukrainian</summary>
 
   - <img src="https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/180px-Flag_of_the_United_States.svg.png" width=32 align="center"> [English](https://github.com/Aeyama-Mod/aeyama/wiki/Home)
   - <img src="https://upload.wikimedia.org/wikipedia/en/thumb/9/9a/Flag_of_Spain.svg/180px-Flag_of_Spain.svg.png" width=32 align="center"> [Spanish](https://github.com/Aeyama-Mod/aeyama/wiki/Home-es)

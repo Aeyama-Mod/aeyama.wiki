@@ -1,6 +1,6 @@
 <details><summary>
 
-## Language: <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/180px-Flag_of_the_People%27s_Republic_of_China.svg.png" width=32 align="center"> [Chinese](https://github.com/Aeyama-Mod/aeyama/wiki/Home-cn)</summary>
+## Language: <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/180px-Flag_of_the_People%27s_Republic_of_China.svg.png" width=32 align="center"> Chinese</summary>
   
   - <img src="https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/180px-Flag_of_the_United_States.svg.png" width=32 align="center"> [English](https://github.com/Aeyama-Mod/aeyama/wiki/Home)
   - <img src="https://upload.wikimedia.org/wikipedia/en/thumb/9/9a/Flag_of_Spain.svg/180px-Flag_of_Spain.svg.png" width=32 align="center"> [Spanish](https://github.com/Aeyama-Mod/aeyama/wiki/Home-es)
