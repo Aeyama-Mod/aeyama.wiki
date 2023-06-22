@@ -6,8 +6,7 @@ This page will list every item in the mod with their name, description and stats
 
 <!---Lumber -->
 <details><summary>
-
-### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-lumber.png" alt="woodLumber" align="center"/> Lumber</summary>
+- ### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-lumber.png" alt="woodLumber" align="center"/> Lumber</summary>
 **Name:** `woodLumber` <br/>
 **Localized Name:** Lumber <br/>
 **Localized Description:** Transformed wood, mostly used in constructions. <br/>

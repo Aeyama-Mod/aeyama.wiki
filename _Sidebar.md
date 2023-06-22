@@ -1,5 +1,5 @@
 # Home
-- [:house: Home](https://github.com/Aeyama-Mod/aeyama/wiki)
+- ### [:house: Home](https://github.com/Aeyama-Mod/aeyama/wiki)
 
 <!---Items  -->
 <details><summary>
