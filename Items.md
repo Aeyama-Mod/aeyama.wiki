@@ -33,11 +33,11 @@ This page will list every item in the mod with their name, description and stats
 
 <details><summary><b>Stats</b></summary>
 
-&nbsp;    `explosiveness:` 0% <br/>
-&nbsp;    `flammability:` 90% <br/>
-&nbsp;    `radioactivity:` 0% <br/>
-&nbsp;    `charge:` 0% <br/>
-&nbsp;    `hardness:` 0
+&nbsp;  `explosiveness:` 0% <br/>
+&nbsp;  `flammability:` 90% <br/>
+&nbsp;  `radioactivity:` 0% <br/>
+&nbsp;  `charge:` 0% <br/>
+&nbsp;  `hardness:` 0
 
 </details></details>
 <!---Lumber -->
@@ -57,11 +57,11 @@ This page will list every item in the mod with their name, description and stats
 
 <details><summary><b>Stats</b></summary>
 
-&nbsp;    `explosiveness:` 0% <br/>
-&nbsp;    `flammability:` 80% <br/>
-&nbsp;    `radioactivity:` 0% <br/>
-&nbsp;    `charge:` 0% <br/>
-&nbsp;    `hardness:` 0
+&nbsp;  `explosiveness:` 0% <br/>
+&nbsp;  `flammability:` 80% <br/>
+&nbsp;  `radioactivity:` 0% <br/>
+&nbsp;  `charge:` 0% <br/>
+&nbsp;  `hardness:` 0
 
 </details></details>
 <!---Wood Shreds -->
@@ -81,11 +81,11 @@ This page will list every item in the mod with their name, description and stats
 
 <details><summary><b>Stats</b></summary>
 
-&nbsp;    `explosiveness:` 0% <br/>
-&nbsp;    `flammability:` 200% <br/>
-&nbsp;    `radioactivity:` 0% <br/>
-&nbsp;    `charge:` 0% <br/>
-&nbsp;    `hardness:` 0
+&nbsp;  `explosiveness:` 0% <br/>
+&nbsp;  `flammability:` 200% <br/>
+&nbsp;  `radioactivity:` 0% <br/>
+&nbsp;  `charge:` 0% <br/>
+&nbsp;  `hardness:` 0
 
 </details></details>
 <!---Lumber Dry -->
@@ -95,7 +95,23 @@ This page will list every item in the mod with their name, description and stats
 
 ### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/carbon.png" alt="carbon" align="center"/> Carbon</summary>
 
-</details>
+&nbsp; **Name:** `carbon` <br/>
+&nbsp; **Localized Name:** Carbon <br/>
+&nbsp; **Localized Description:** The result of wood burning, really useful to harden iron. <br/>
+&nbsp; **Color:** <img src="https://placehold.co/16x16/313131/item-color.png" align="center"> `#313131` <br/><br/>
+
+&nbsp; **Produced in:** *Can't be produced yet* <br/>
+&nbsp; **Produced with:** Items with more than 80% `flammability`.
+
+<details><summary><b>Stats</b></summary>
+
+&nbsp;  `explosiveness:` 0% <br/>
+&nbsp;  `flammability:` 30% <br/>
+&nbsp;  `radioactivity:` 0% <br/>
+&nbsp;  `charge:` 0% <br/>
+&nbsp;  `hardness:` 0
+
+</details></details>
 <!---Carbon -->
 
 <!---Stone -->
@@ -103,7 +119,23 @@ This page will list every item in the mod with their name, description and stats
 
 ### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/stone.png" alt="stone" align="center"/> Stone</summary>
 
-</details>
+&nbsp; **Name:** `stone` <br/>
+&nbsp; **Localized Name:** Stone <br/>
+&nbsp; **Localized Description:** One of the first resources of this world, used in a lot of early tech. Can be found almost everywhere. <br/>
+&nbsp; **Color:** <img src="https://placehold.co/16x16/e0b28d/item-color.png" align="center"> `#e0b28d` <br/><br/>
+
+&nbsp; **Produced in:** [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/drills/stone-miner.png" alt="stoneMiner" width=32 height=32 align="center"/>](https://github.com/Aeyama-Mod/aeyama/wiki/Blocks#-stone-miner) <br/>
+&nbsp; **Produced with:** <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/environment/floors/floor-stonea1.png" alt="floorStoneA" width=32 height=32 align="center"/> <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/environment/floors/floor-stoneb1.png" alt="floorStoneB" width=32 height=32 align="center"/> <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/environment/floors/floor-stonec1.png" alt="floorStoneC" width=32 height=32 align="center"/>
+
+<details><summary><b>Stats</b></summary>
+
+&nbsp;  `explosiveness:` 0% <br/>
+&nbsp;  `flammability:` 90% <br/>
+&nbsp;  `radioactivity:` 0% <br/>
+&nbsp;  `charge:` 0% <br/>
+&nbsp;  `hardness:` 0
+
+</details></details>
 <!---Stone -->
 
 <!---Stone Pebbles -->
@@ -111,7 +143,23 @@ This page will list every item in the mod with their name, description and stats
 
 ### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/stone-pebbles.png" alt="stonePebbles" align="center"/> Stone Pebbles</summary>
 
-</details>
+&nbsp; **Name:** `stonePebbles` <br/>
+&nbsp; **Localized Name:** Stone Pebbles <br/>
+&nbsp; **Localized Description:** Small stones and bits from bigger stones. <br/>
+&nbsp; **Color:** <img src="https://placehold.co/16x16/e0b28c/item-color.png" align="center"> `#e0b28c` <br/><br/>
+
+&nbsp; **Produced in:** *Can't be produced yet.* <br/>
+&nbsp; **Produced with:** [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/stone.png" alt="stone" width=32 height=32 align="center"/>](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-stone)
+
+<details><summary><b>Stats</b></summary>
+
+&nbsp;  `explosiveness:` 0% <br/>
+&nbsp;  `flammability:` 0% <br/>
+&nbsp;  `radioactivity:` 0% <br/>
+&nbsp;  `charge:` 0% <br/>
+&nbsp;  `hardness:` 0
+
+</details></details>
 <!---Stone Pebbles -->
 
 <!---Stone Brick -->
@@ -119,7 +167,23 @@ This page will list every item in the mod with their name, description and stats
 
 ### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/stone-brick.png" alt="stoneBrick" align="center"/> Stone Brick</summary>
 
-</details>
+&nbsp; **Name:** `stonePebbles` <br/>
+&nbsp; **Localized Name:** Stone Brick <br/>
+&nbsp; **Localized Description:** Mostly used in advanced building, can give a strong base. <br/>
+&nbsp; **Color:** <img src="https://placehold.co/16x16/e0b28c/item-color.png" align="center"> `#e0b28c` <br/><br/>
+
+&nbsp; **Produced in:** [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/production/brick-maker.png" alt="brickMaker" width=32 height=32 align="center"/>](https://github.com/Aeyama-Mod/aeyama/wiki/Blocks#-brick-maker) <br/>
+&nbsp; **Produced with:** [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/stone.png" alt="tree" width=32 height=32 align="center"/>](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-stone)
+
+<details><summary><b>Stats</b></summary>
+
+&nbsp;  `explosiveness:` 0% <br/>
+&nbsp;  `flammability:` 0% <br/>
+&nbsp;  `radioactivity:` 0% <br/>
+&nbsp;  `charge:` 0% <br/>
+&nbsp;  `hardness:` 0
+
+</details></details>
 <!---Stone Brick -->
 
 <!---Raw Iron -->
