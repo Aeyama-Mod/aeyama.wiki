@@ -1,5 +1,17 @@
 # Items
 
+<details><summary>
+
+#### Language: <img src="https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/180px-Flag_of_the_United_States.svg.png" width=32 align="center"> English</summary>
+
+  - <img src="https://upload.wikimedia.org/wikipedia/en/thumb/9/9a/Flag_of_Spain.svg/180px-Flag_of_Spain.svg.png" width=32 align="center"> [Spanish](https://github.com/Aeyama-Mod/aeyama/wiki/Items-es) *(NOT TRANSLATED)*
+  - <img src="https://upload.wikimedia.org/wikipedia/en/thumb/c/c3/Flag_of_France.svg/180px-Flag_of_France.svg.png" width=32 align="center"> [French](https://github.com/Aeyama-Mod/aeyama/wiki/Items-fr) *(NOT TRANSLATED)*
+  - <img src="https://upload.wikimedia.org/wikipedia/en/thumb/1/12/Flag_of_Poland.svg/180px-Flag_of_Poland.svg.png" width=32 align="center"> [Polish](https://github.com/Aeyama-Mod/aeyama/wiki/Items-pl) *(NOT TRANSLATED)*
+  - <img src="https://upload.wikimedia.org/wikipedia/en/thumb/f/f3/Flag_of_Russia.svg/180px-Flag_of_Russia.svg.png" width=32 align="center"> [Russian](https://github.com/Aeyama-Mod/aeyama/wiki/Items-ru) *(NOT TRANSLATED)*
+  - <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/180px-Flag_of_Ukraine.svg.png" width=32 align="center"> [Ukrainian](https://github.com/Aeyama-Mod/aeyama/wiki/Items-ua) *(NOT TRANSLATED)*
+  - <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/180px-Flag_of_the_People%27s_Republic_of_China.svg.png" width=32 align="center"> [Chinese](https://github.com/Aeyama-Mod/aeyama/wiki/Items-cn) *(NOT TRANSLATED)*
+</details>
+
 This page will list every item in the mod with their name, description and stats.
 
 <details><summary>
@@ -14,7 +26,7 @@ This page will list every item in the mod with their name, description and stats
 &nbsp; **Name:** `woodLumber` <br/>
 &nbsp; **Localized Name:** Lumber <br/>
 &nbsp; **Localized Description:** Transformed wood, mostly used in constructions. <br/>
-&nbsp; **Color:** <img src="https://placehold.co/16x16/bf7d5a/item-color.png" align="center"> `#bf7d5a` <br/>
+&nbsp; **Color:** <img src="https://placehold.co/16x16/bf7d5a/item-color.png" align="center"> `#bf7d5a` <br/><br/>
 
 &nbsp; **Produced in:** [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/drills/wood-harvester.png" alt="woodHarvester" width=32 height=32 align="center"/>](https://github.com/Aeyama-Mod/aeyama/wiki/Blocks#-wood-harvester) <br/>
 &nbsp; **Produced with:** <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/environment/walls/wall-tree1.png" alt="tree" width=32 height=32 align="center"/>
@@ -25,7 +37,7 @@ This page will list every item in the mod with their name, description and stats
 &nbsp;    `flammability:` 90% <br/>
 &nbsp;    `radioactivity:` 0% <br/>
 &nbsp;    `charge:` 0% <br/>
-&nbsp;    `hardness:` 0 <br/>
+&nbsp;    `hardness:` 0
 
 </details></details>
 <!---Lumber -->
@@ -37,8 +49,8 @@ This page will list every item in the mod with their name, description and stats
 
 &nbsp; **Name:** `woodShreds` <br/>
 &nbsp; **Localized Name:** Wood Shreds <br/>
-&nbsp; **Localized Description:** Wood broken down in tiny bits, doesn't have many uses. <br/><br/>
-&nbsp; **Color:** <img src="https://placehold.co/16x16/efbf8f/item-color.png" align="center"> `#efbf8f` <br/>
+&nbsp; **Localized Description:** Wood broken down in tiny bits, doesn't have many uses. <br/>
+&nbsp; **Color:** <img src="https://placehold.co/16x16/efbf8f/item-color.png" align="center"> `#efbf8f` <br/><br/>
 
 &nbsp; **Produced in:** [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/production/shredder.png" alt="shredder" width=32 height=32 align="center"/>](https://github.com/Aeyama-Mod/aeyama/wiki/Blocks#-shredder) <br/>
 &nbsp; **Produced with:** [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-lumber.png" alt="woodLumber" width=32 height=32 align="center"/>](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-lumber)
@@ -49,7 +61,7 @@ This page will list every item in the mod with their name, description and stats
 &nbsp;    `flammability:` 80% <br/>
 &nbsp;    `radioactivity:` 0% <br/>
 &nbsp;    `charge:` 0% <br/>
-&nbsp;    `hardness:` 0 <br/>
+&nbsp;    `hardness:` 0
 
 </details></details>
 <!---Wood Shreds -->
@@ -61,8 +73,8 @@ This page will list every item in the mod with their name, description and stats
 
 &nbsp; **Name:** `woodLumberDry` <br/>
 &nbsp; **Localized Name:** Dry Wood <br/>
-&nbsp; **Localized Description:** Dried wood, obtained from the wood dryer. Burns really well. <br/><br/>
-&nbsp; **Color:** <img src="https://placehold.co/16x16/7b6b60/item-color.png" align="center"> `#7b6b60` <br/>
+&nbsp; **Localized Description:** Dried wood, obtained from the wood dryer. Burns really well. <br/>
+&nbsp; **Color:** <img src="https://placehold.co/16x16/7b6b60/item-color.png" align="center"> `#7b6b60` <br/><br/>
 
 &nbsp; **Produced in:** [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/production/wood-dryer.png" alt="woodDryer" width=32 height=32 align="center"/>](https://github.com/Aeyama-Mod/aeyama/wiki/Blocks#-wood-dryer) <br/>
 &nbsp; **Produced with:** [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-lumber.png" alt="woodLumber" width=32 height=32 align="center"/>](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-lumber)
@@ -73,7 +85,7 @@ This page will list every item in the mod with their name, description and stats
 &nbsp;    `flammability:` 200% <br/>
 &nbsp;    `radioactivity:` 0% <br/>
 &nbsp;    `charge:` 0% <br/>
-&nbsp;    `hardness:` 0 <br/>
+&nbsp;    `hardness:` 0
 
 </details></details>
 <!---Lumber Dry -->
