@@ -1,3 +1,5 @@
+# Items
+
 This page will list every item in the mod with their name, description and stats.
 
 <details><summary>
@@ -9,39 +11,71 @@ This page will list every item in the mod with their name, description and stats
 
 ### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-lumber.png" alt="woodLumber" align="center"/> Lumber</summary>
 
-- **Name:** `woodLumber`
-- **Localized Name:** Lumber
-- **Localized Description:** Transformed wood, mostly used in constructions.
-<br/><br/>
+&nbsp; **Name:** `woodLumber` <br/>
+&nbsp; **Localized Name:** Lumber <br/>
+&nbsp; **Localized Description:** Transformed wood, mostly used in constructions. <br/>
+&nbsp; **Color:** <img src="https://placehold.co/16x16/bf7d5a/item-color.png" align="center"> `#bf7d5a` <br/>
 
-- **Produced in:** [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/drills/wood-harvester.png" alt="woodHarvester" width=32 height=32 align="center"/>](https://github.com/Aeyama-Mod/aeyama/wiki/Blocks#-wood-harvester)
-- **Produced with:** <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/environment/walls/wall-tree1.png" alt="tree" width=32 height=32 align="center"/>
+&nbsp; **Produced in:** [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/drills/wood-harvester.png" alt="woodHarvester" width=32 height=32 align="center"/>](https://github.com/Aeyama-Mod/aeyama/wiki/Blocks#-wood-harvester) <br/>
+&nbsp; **Produced with:** <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/environment/walls/wall-tree1.png" alt="tree" width=32 height=32 align="center"/>
 
-- <details><summary><b>Stats</b></summary>
+<details><summary><b>Stats</b></summary>
 
-&nbsp;   `explosiveness:` 0% <br/>
-&nbsp;   `flammability:` 90% <br/>
-&nbsp;   `radioactivity:` 0% <br/>
-&nbsp;   `charge:` 0% <br/>
-&nbsp;   `hardness:` 0 <br/>
+&nbsp;    `explosiveness:` 0% <br/>
+&nbsp;    `flammability:` 90% <br/>
+&nbsp;    `radioactivity:` 0% <br/>
+&nbsp;    `charge:` 0% <br/>
+&nbsp;    `hardness:` 0 <br/>
 
-</details>
+</details></details>
 <!---Lumber -->
 
-<!---Shreds -->
+<!---Wood Shreds -->
 <details><summary>
 
-### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-shreds.png" alt="woodShreds" align="center"/> Shreds</summary>
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-shreds.png" alt="woodShreds" align="center"/> Wood Shreds</summary>
 
-</details>
-<!---Shreds -->
+&nbsp; **Name:** `woodShreds` <br/>
+&nbsp; **Localized Name:** Wood Shreds <br/>
+&nbsp; **Localized Description:** Wood broken down in tiny bits, doesn't have many uses. <br/><br/>
+&nbsp; **Color:** <img src="https://placehold.co/16x16/efbf8f/item-color.png" align="center"> `#efbf8f` <br/>
+
+&nbsp; **Produced in:** [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/production/shredder.png" alt="shredder" width=32 height=32 align="center"/>](https://github.com/Aeyama-Mod/aeyama/wiki/Blocks#-shredder) <br/>
+&nbsp; **Produced with:** [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-lumber.png" alt="woodLumber" width=32 height=32 align="center"/>](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-lumber)
+
+<details><summary><b>Stats</b></summary>
+
+&nbsp;    `explosiveness:` 0% <br/>
+&nbsp;    `flammability:` 80% <br/>
+&nbsp;    `radioactivity:` 0% <br/>
+&nbsp;    `charge:` 0% <br/>
+&nbsp;    `hardness:` 0 <br/>
+
+</details></details>
+<!---Wood Shreds -->
 
 <!---Lumber Dry -->
 <details><summary>
 
-### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-lumber-dry.png" alt="woodLumberDry" align="center"/> Lumber Dry</summary>
+### <img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-lumber-dry.png" alt="lumberDry" align="center"/> Lumber Dry</summary>
 
-</details>
+&nbsp; **Name:** `woodLumberDry` <br/>
+&nbsp; **Localized Name:** Dry Wood <br/>
+&nbsp; **Localized Description:** Dried wood, obtained from the wood dryer. Burns really well. <br/><br/>
+&nbsp; **Color:** <img src="https://placehold.co/16x16/7b6b60/item-color.png" align="center"> `#7b6b60` <br/>
+
+&nbsp; **Produced in:** [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/blocks/production/wood-dryer.png" alt="woodDryer" width=32 height=32 align="center"/>](https://github.com/Aeyama-Mod/aeyama/wiki/Blocks#-wood-dryer) <br/>
+&nbsp; **Produced with:** [<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/wood-lumber.png" alt="woodLumber" width=32 height=32 align="center"/>](https://github.com/Aeyama-Mod/aeyama/wiki/Items#-lumber)
+
+<details><summary><b>Stats</b></summary>
+
+&nbsp;    `explosiveness:` 0% <br/>
+&nbsp;    `flammability:` 200% <br/>
+&nbsp;    `radioactivity:` 0% <br/>
+&nbsp;    `charge:` 0% <br/>
+&nbsp;    `hardness:` 0 <br/>
+
+</details></details>
 <!---Lumber Dry -->
 
 <!---Carbon -->
