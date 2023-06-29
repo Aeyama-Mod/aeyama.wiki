@@ -274,21 +274,21 @@ This page will list every item in the mod with their name, description and stats
 </details>
 <!---Bronze -->
 
-<!---Raw Aluminium -->
+<!---Raw Aluminum -->
 <details><summary>
 
-### <!--<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/raw-aluminium.png" alt="rawAluminium" align="center"/>--> Raw Aluminium</summary>
+### <!--<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/raw-aluminum.png" alt="rawAluminum" align="center"/>--> Raw Aluminum</summary>
 
 </details>
-<!---Raw Aluminium -->
+<!---Raw Aluminum -->
 
-<!---Aluminium -->
+<!---Aluminum -->
 <details><summary>
 
-### <!--<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/aluminium.png" alt="aluminium" align="center"/>--> Aluminium</summary>
+### <!--<img src="https://raw.githubusercontent.com/Aeyama-Mod/aeyama/main/src/assets/sprites/items/material/aluminum.png" alt="aluminum" align="center"/>--> Aluminum</summary>
 
 </details>
-<!---Aluminium -->
+<!---Aluminum -->
 
 <!---Raw Titanium -->
 <details><summary>
